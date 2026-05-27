@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Студент">
+    <meta name="keywords" content="кино, фильмы, новости кино, премьеры, рецензии, КиноМир">
+    <meta name="description" content="КиноМир - главные новости кинематографа, обзоры фильмов, топ проката">
+    <title>КиноМир - главная страница</title>
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/image.css">
+</head>
+<body>
+
+<!-- ШАПКА -->
+<header class="header">
+    <div class="header-content">
+        <h1>КиноМир</h1>
+        <p class="slogan">Мир кино в каждом кадре</p>
+    </div>
+    
+    <div class="nav-and-search">
+        <div class="header-buttons">
+            <button class="nav-btn">Войти</button>
+            <button class="nav-btn">Регистрация</button>
+        </div>
+        <div class="search-area">
+            <input type="text" placeholder="Поиск фильмов...">
+            <button>Искать</button>
+        </div>
+    </div>
+    
+    <div class="premiere-block">
+        <div class="premiere-text">
+            <h3>Премьера недели: "Фуриоса: Хроники Безумного Макса"</h3>
+            <div class="premiere-nav">
+                <button class="circle-btn circle-btn-left">⇦</button>
+                <button class="circle-btn circle-btn-right">⇨</button>
+            </div>
+        </div>
+        <div class="header-image">
+            <img src="image/Фуриоса_Премьера.jpg" alt="Фуриоса">
+        </div>
+    </div>
+</header>
+
+<!-- ОСНОВНОЙ КОНТЕЙНЕР -->
+<div class="layout">
+    <!-- САЙДБАР СПРАВА -->
+    <nav class="sidebar">
+        <h2>Меню</h2>
+        <ul class="main-menu">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="pages/Страница_2.html">Добавить фильм</a></li>
+            <li><a href="pages/Страница_1.html">Обзоры фильмов</a></li>
+        </ul>
+        <h3>Жанры</h3>
+        <ul class="genre-menu">
+            <li><a href="#">Боевик</a></li>
+            <li><a href="#">Комедия</a></li>
+            <li><a href="#">Драма</a></li>
+        </ul>
+    </nav>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ -->
+    <main class="content">
+        <article>
+            <div class="content-header">
+                <h1>Главные новости кинематографа</h1>
+                <img src="image/мини-картинка.jpg" alt="мини картинка" class="content-mini-img">
+            </div>
+            
+            <div class="post-meta">
+                <span>Опубликовано</span>
+                <span class="separator">|</span>
+                <span>05.05.2026</span>
+                <span class="separator">|</span>
+                <span>Автор</span>
+                <span class="separator">|</span>
+                <span>Админ</span>
+                <span class="separator">|</span>
+                <span>Категория</span>
+                <span class="separator">|</span>
+                <span>Фильмы</span>
+            </div>
+            
+            <section>
+                <p>Долгожданная премьера фильма Джорджа Миллера «Фуриоса» собрала рекордную кассу в первые выходные. 
+                Приквел «Безумного Макса: Дорога ярости» рассказывает историю молодой воительницы Фуриосы, 
+                которая борется за выживание в постапокалиптической пустыне. Критики уже назвали фильм 
+                одним из лучших экшн-фильмов десятилетия. В главных ролях: Аня Тейлор-Джой, Крис Хемсворт и Том Берк. Режиссёр обещает 
+                зрелищные погони и невероятные трюки, снятые без использования компьютерной графики.</p>
+            </section>
+
+            <h2 class="same-color">Жанры современного кино</h2>
+            <h3 class="same-color">Комедии и лёгкое кино</h3>
+            <h4 class="same-color">Драматические фильмы</h4>
+            <h5 class="same-color">Фантастика и фэнтези</h5>
+            <h6 class="same-color">Боевики и экшн</h6>
+
+            <section>
+                <div style="margin-top: 30px;">
+                    <div class="review-border">
+                        <p>Биографическая драма Кристофера Нолана «Оппенгеймер» получила 7 премий «Оскар», включая «Лучший фильм». Картина рассказывает о создателе атомной бомбы и его внутренних противоречиях. Киллиан Мёрфи выдал лучшую роль в своей карьере. Фильм уже доступен для просмотра в онлайн-кинотеатрах. Настоятельно рекомендуем к просмотру всем ценителям качественного кино.</p>
+                    </div>
+                </div>
+            </section>
+        </article>
+    </main>
+</div>
+
+<!-- ПОДВАЛ -->
+<footer class="footer">
+    <p>&copy; 2026 КиноМир. Все права защищены.</p>
+    <p>При использовании материалов ссылка на сайт обязательна.</p>
+    <p>Контакты: info@kinomir.ru | +7 (949) 452-98-78</p>
+</footer>
+
+</body>
+</html>

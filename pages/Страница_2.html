@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Студент">
+    <meta name="keywords" content="кино, фильмы, добавить фильм, КиноМир">
+    <meta name="description" content="КиноМир - Добавление фильма в базу">
+    <title>КиноМир - добавить фильм</title>
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/image.css">
+</head>
+<body>
+
+<!-- ШАПКА -->
+<header class="header">
+    <div class="header-content">
+        <h1>КиноМир</h1>
+        <p class="slogan">Мир кино в каждом кадре</p>
+    </div>
+    
+    <div class="nav-and-search">
+        <div class="header-buttons">
+            <button class="nav-btn">Войти</button>
+            <button class="nav-btn">Регистрация</button>
+        </div>
+        <div class="search-area">
+            <input type="text" placeholder="Поиск фильмов...">
+            <button>Искать</button>
+        </div>
+    </div>
+</header>
+
+<!-- ОСНОВНОЙ КОНТЕЙНЕР -->
+<div class="layout">
+    <nav class="sidebar">
+        <h2>Меню</h2>
+        <ul class="main-menu">
+            <li><a href="../index.html">Главная</a></li>
+            <li><a href="#">Новости кино</a></li>
+            <li><a href="Страница_1.html">Обзоры фильмов</a></li>
+        </ul>
+        <h3>Жанры</h3>
+        <ul class="genre-menu">
+            <li><a href="#">Боевик</a></li>
+            <li><a href="#">Комедия</a></li>
+            <li><a href="#">Драма</a></li>
+        </ul>
+    </nav>
+
+    <main class="content" style="padding: 20px;">
+        <div style="text-align: center; margin-bottom: 20px;">
+            <img src="../image/Просмотр_фильма.png" alt="Просмотр фильмов" style="width: 260px;">
+        </div>
+        
+        <h2 style="color: #e94560; text-align: center; margin-bottom: 25px;">📝 Добавление фильма</h2>
+        
+        <form style="max-width: 550px; margin: 0 auto; background: #f9f9f9; padding: 25px; border-radius: 12px;">
+            
+            <div style="margin-bottom: 18px;">
+                <label style="display: block; margin-bottom: 6px; font-weight: bold; color: #2d3561;">Название фильма *</label>
+                <input type="text" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 6px;" placeholder="Например: Оппенгеймер" required>
+            </div>
+            
+            <div style="margin-bottom: 18px;">
+                <label style="display: block; margin-bottom: 6px; font-weight: bold; color: #2d3561;">Оригинальное название</label>
+                <input type="text" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 6px;" placeholder="Например: Oppenheimer">
+            </div>
+            
+            <div style="margin-bottom: 18px;">
+                <label style="display: block; margin-bottom: 6px; font-weight: bold; color: #2d3561;">Режиссер *</label>
+                <input type="text" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 6px;" placeholder="Кристофер Нолан" required>
+            </div>
+            
+            <div style="margin-bottom: 18px;">
+                <label style="display: block; margin-bottom: 6px; font-weight: bold; color: #2d3561;">Год выпуска *</label>
+                <input type="number" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 6px;" placeholder="2023" min="1900" max="2026" required>
+            </div>
+            
+            <div style="margin-bottom: 18px;">
+                <label style="display: block; margin-bottom: 6px; font-weight: bold; color: #2d3561;">Жанр *</label>
+                <select style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 6px;">
+                    <option value="">— Выберите жанр —</option>
+                    <option>Боевик</option>
+                    <option>Комедия</option>
+                    <option>Драма</option>
+                    <option>Фантастика</option>
+                    <option>Триллер</option>
+                    <option>Ужасы</option>
+                    <option>Мелодрама</option>
+                </select>
+            </div>
+            
+            <div style="margin-bottom: 18px;">
+                <label style="display: block; margin-bottom: 6px; font-weight: bold; color: #2d3561;">Длительность (минуты)</label>
+                <input type="number" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 6px;" placeholder="Например: 120">
+            </div>
+            
+            <div style="margin-bottom: 18px;">
+                <label style="display: block; margin-bottom: 6px; font-weight: bold; color: #2d3561;">Страна</label>
+                <input type="text" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 6px;" placeholder="США, Великобритания и др.">
+            </div>
+            
+            <div style="margin-bottom: 18px;">
+                <label style="display: block; margin-bottom: 6px; font-weight: bold; color: #2d3561;">Постер (PNG)</label>
+                <input type="file" accept="image/png" style="width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 6px;">
+                <small style="color: #888;">Поддерживается только формат PNG</small>
+            </div>
+            
+            <div style="margin-bottom: 18px;">
+                <label style="display: block; margin-bottom: 6px; font-weight: bold; color: #2d3561;">Краткое описание</label>
+                <textarea rows="3" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 6px; font-family: inherit;" placeholder="Введите краткое описание фильма..."></textarea>
+            </div>
+            
+            <div style="display: flex; gap: 15px; margin-top: 25px;">
+                <button type="submit" style="flex: 1; padding: 12px; background: #e94560; color: white; border: none; border-radius: 30px; cursor: pointer; font-weight: bold;">✅ Добавить фильм</button>
+                <button type="reset" style="flex: 1; padding: 12px; background: #2d3561; color: white; border: none; border-radius: 30px; cursor: pointer;">🗑 Очистить форму</button>
+            </div>
+            
+            <p style="text-align: center; font-size: 0.8em; color: #888; margin-top: 20px;">* — поля, обязательные для заполнения</p>
+        </form>
+        
+        <!-- ССЫЛКА НАЗАД -->
+        <div style="margin-top: 30px; text-align: center;">
+            <a href="../index.html" style="color: #e94560; text-decoration: none; font-weight: bold;">← Вернуться на главную</a>
+        </div>
+    </main>
+</div>
+
+<!-- ПОДВАЛ -->
+<footer class="footer">
+    <p>&copy; 2026 КиноМир. Все права защищены.</p>
+    <p>При использовании материалов ссылка на сайт обязательна.</p>
+    <p>Контакты: info@kinomir.ru | +7 (949) 452-98-78</p>
+</footer>
+
+</body>
+</html>
